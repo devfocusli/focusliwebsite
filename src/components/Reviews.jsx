@@ -60,7 +60,7 @@ export default function Reviews() {
     {
       id: 'pooja',
       category: 'NEET',
-      quote: "Anti-quit device admin mode is unbreakable. I used to uninstall other timers when I got bored. Focusli literally wouldn't let me delete it until my 3-hour mock test ended.",
+      quote: "Strict Mode is unbreakable. I used to pause other timers when I got bored. Focusli holds the line and keeps the session running until my 3-hour mock test ends.",
       author: "Pooja Deshmukh",
       role: "NEET Repeat Year",
       score: "AIIMS Delhi Bound",

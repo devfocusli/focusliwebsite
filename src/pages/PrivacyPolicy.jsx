@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 
 export default function PrivacyPolicy({ setActivePage }) {
-  const lastUpdated = "October 26, 2026";
+  const lastUpdated = "November 22, 2026";
 
   return (
     <div className="min-h-screen bg-main text-white header-clearance pb-24 relative">
@@ -89,7 +89,7 @@ export default function PrivacyPolicy({ setActivePage }) {
             <li><a href="#section-2" className="hover-underline">2. Information We Collect &amp; Process</a></li>
             <li><a href="#section-3" className="hover-underline">3. Android Permissions &amp; System Disclosure</a></li>
             <li><a href="#section-4" className="hover-underline">4. Accessibility Service Policy Declaration</a></li>
-            <li><a href="#section-5" className="hover-underline">5. Device Admin &amp; Anti-Uninstall Shield</a></li>
+            <li><a href="#section-5" className="hover-underline">5. Strict Mode</a></li>
             <li><a href="#section-6" className="hover-underline">6. Cloud Synchronization &amp; Focus Squads</a></li>
             <li><a href="#section-7" className="hover-underline">7. Data Storage, Security &amp; Encryption</a></li>
             <li><a href="#section-8" className="hover-underline">8. Data Retention &amp; User Deletion Rights</a></li>
@@ -267,6 +267,51 @@ export default function PrivacyPolicy({ setActivePage }) {
                 </ul>
               </div>
 
+              {/* Explicit Google Play Data Safety Declaration for AccessibilityService */}
+              <div className="p-5 rounded-xl bg-white-5 border border-brand-30 space-y-4">
+                <h4 className="text-brand font-bold text-sm uppercase tracking-wider flex items-center gap-2">
+                  <Shield className="w-4 h-4 text-brand" />
+                  <span>Google Play Data Safety &amp; Prominent Disclosure Breakdown</span>
+                </h4>
+                
+                <div className="space-y-3 text-xs sm-text-sm text-white-80">
+                  <div className="p-3-5 rounded-lg bg-black-30 border border-white-10">
+                    <div className="font-semibold text-white mb-1 flex items-center justify-between">
+                      <span className="text-brand">1. Other actions (App Activity)</span>
+                      <span className="text-xs px-2 py-0-5 rounded bg-emerald-500-20 text-emerald-300 font-mono">Processed On-Device Only</span>
+                    </div>
+                    <p className="text-white-70">
+                      <strong>Data Accessed:</strong> The AccessibilityService API monitors foreground window transitions and application launch events (classified as "Other actions" under Google Play Data Safety).<br />
+                      <strong>Purpose:</strong> Strictly required to provide core app-blocking functionality — detecting when a restricted application is opened during an active timer countdown and presenting the Focus Shield overlay.<br />
+                      <strong>Storage &amp; Sharing:</strong> This data is transiently processed in real time on your local hardware. It is never logged, stored in persistent memory, uploaded to servers, or shared with third parties. No keystrokes, passwords, or interactions inside other apps are monitored.
+                    </p>
+                  </div>
+
+                  <div className="p-3-5 rounded-lg bg-black-30 border border-white-10">
+                    <div className="font-semibold text-white mb-1 flex items-center justify-between">
+                      <span className="text-brand">2. Personal identifiers (Personal Info)</span>
+                      <span className="text-xs px-2 py-0-5 rounded bg-emerald-500-20 text-emerald-300 font-mono">NEVER Accessed or Collected</span>
+                    </div>
+                    <p className="text-white-70">
+                      <strong>Data Declaration:</strong> The AccessibilityService API does <strong>NOT</strong> access, collect, store, or share any personal identifiers.<br />
+                      <strong>Scope:</strong> Personal names, email addresses, phone numbers, account login credentials, financial info, and government IDs are never read or transmitted by the AccessibilityService.<br />
+                      <strong>Focusli App Architecture:</strong> The Focusli application operates completely authentication-free without requiring user accounts or profile creation.
+                    </p>
+                  </div>
+
+                  <div className="p-3-5 rounded-lg bg-black-30 border border-white-10">
+                    <div className="font-semibold text-white mb-1 flex items-center justify-between">
+                      <span className="text-brand">3. Device or other identifiers</span>
+                      <span className="text-xs px-2 py-0-5 rounded bg-emerald-500-20 text-emerald-300 font-mono">Not Accessed by Accessibility</span>
+                    </div>
+                    <p className="text-white-70">
+                      <strong>AccessibilityService:</strong> Does not read or transmit hardware or device identifiers.<br />
+                      <strong>App Level Use:</strong> Focusli uses a pseudonymous, hardware-derived device identifier solely for managing focus session completion records and local streaks offline.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               <div className="p-4 rounded-xl bg-card border border-white-10">
                 <h4 className="text-white font-semibold text-sm mb-2">What Focusli NEVER Does with Accessibility:</h4>
                 <div className="grid sm-grid-cols-2 gap-3 pt-1">
@@ -302,17 +347,17 @@ export default function PrivacyPolicy({ setActivePage }) {
           {/* SECTION 5 */}
           <section id="section-5" className="scroll-mt-36">
             <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">5.</span> Device Administrator &amp; Anti-Uninstall Shield
+              <span className="text-brand">5.</span> Strict Mode
             </h2>
             <p className="mb-4">
-              Focusli includes an optional <strong>"Strict Mode"</strong> feature powered by Android's Device Administration API (<code>StrictModeDeviceAdminReceiver</code>):
+              Focusli includes an optional <strong>"Strict Mode"</strong> feature that locks the Focusli timer:
             </p>
             <div className="p-4 rounded-xl bg-card border border-white-10 space-y-2">
               <p className="text-sm text-white-70">
-                <strong>Purpose:</strong> Students facing severe digital addiction frequently uninstall productivity timers during weak moments of impulse. With Strict Mode activated, device administrator privileges prevent uninstallation or clearing app storage while a session timer is counting down.
+                <strong>Purpose:</strong> To help students maintain self-discipline during high-stakes study sessions. With Strict Mode activated, you cannot pause, bypass, or cancel the focus session until your timer finishes counting down.
               </p>
               <p className="text-sm text-white-70">
-                <strong>User Control:</strong> Device Administrator permissions are 100% voluntary. You can deactivate them at any time in the app's Settings menu as soon as your active timer concludes. Focusli never uses Device Administrator privileges for remote wipes or device lockouts.
+                <strong>User Control:</strong> Strict Mode only affects the Focusli timer. It never prevents you from changing device settings, turning off the Focusli Accessibility Service, or uninstalling Focusli at any time. Focusli does not use Device Administrator privileges.
               </p>
             </div>
           </section>

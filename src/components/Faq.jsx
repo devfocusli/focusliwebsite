@@ -11,7 +11,7 @@ export default function Faq() {
     },
     {
       q: "What makes Strict Mode unbreakable compared to other blockers?",
-      a: "Most blockers can easily be closed via recent apps or uninstalled when you feel an impulse to scroll. With Focusli's Strict Mode enabled, device administrator and system shield protections activate. You cannot exit early, kill the background service, or uninstall the app until your timer reaches zero. There are genuinely no loopholes."
+      a: "Most blockers can easily be closed via recent apps or paused when you feel an impulse to scroll. With Focusli's Strict Mode enabled, the timer is locked. You cannot pause or end the session early in Focusli until it reaches zero. You can still change your device settings or uninstall Focusli at any time."
     },
     {
       q: "Can I block just Reels and Shorts without blocking the whole app?",

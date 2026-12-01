@@ -82,7 +82,7 @@ export default function CreatorWall() {
       title: 'From 6 hrs screen time to 14 hrs daily deep work',
       bgGradient: 'reel-bg-ca',
       tag: 'CA Final',
-      quote: "Strict Mode's anti-uninstall admin shield stopped me from bypassing the blocker during tax audit prep. My screen time plummeted from 6h to 45min.",
+      quote: "Strict Mode's unbreakable shield stopped me from pausing or bypassing the session during tax audit prep. My screen time plummeted from 6h to 45min.",
       likes: '32K',
       stat: 'CA Finalist • Screen time -5.2h'
     },

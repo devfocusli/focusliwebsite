@@ -15,14 +15,14 @@ const tabFeatures = [
     tabIcon: Lock,
     tag: 'Unbreakable Commitment',
     title: "No way out until you're done",
-    desc: "Start a study session and Focusli holds the line. You can't quit early, bypass with task managers, or uninstall the app until your timer completes. No loopholes, no excuses.",
+    desc: "Start a study session and Focusli holds the line. You can't pause or end the session in Focusli until your timer completes. No excuses.",
     variant: 'timer',
     highlights: [
-      'Anti-uninstall device administrator enforcement',
+      'Unbreakable focus session enforcement',
       'Instant screen-lock overlay if blocked apps open',
-      'Zero bypass cheats or task-killer loopholes'
+      'No pausing the timer once it starts'
     ],
-    badgeText: 'Device Admin Shield Active'
+    badgeText: 'Strict Mode Active'
   },
   {
     id: 'youtube-study',
@@ -370,7 +370,7 @@ export default function FeatureGrid() {
             </p>
           </div>
 
-          {/* Bento 2: Anti-Quit Device Admin */}
+          {/* Bento 2: Anti-Quit Strict Mode */}
           <div
             className="glass-card"
             style={{
@@ -397,10 +397,10 @@ export default function FeatureGrid() {
               <Lock style={{ width: '20px', height: '20px', color: '#f87171' }} />
             </div>
             <h4 style={{ fontFamily: 'Outfit, sans-serif', fontSize: '1.25rem', fontWeight: 700, color: '#fff', marginBottom: '8px' }}>
-              Anti-Quit Device Protection
+              Unbreakable Focus Protection
             </h4>
             <p style={{ color: '#8F95A5', fontSize: '0.9rem', lineHeight: 1.6 }}>
-              Strict Mode locks out task killer loopholes, clearing app data, or uninstallation until your session finishes. Built for high-stakes exam discipline.
+              Strict Mode locks the Focusli timer so you can't pause or end a session until your countdown finishes. Built for high-stakes exam discipline.
             </p>
           </div>
 
