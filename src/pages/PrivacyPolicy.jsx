@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 
 export default function PrivacyPolicy({ setActivePage }) {
-  const lastUpdated = "November 22, 2026";
+  const lastUpdated = "December 2, 2026";
 
   return (
     <div className="min-h-screen bg-main text-white header-clearance pb-24 relative">
@@ -70,10 +70,10 @@ export default function PrivacyPolicy({ setActivePage }) {
             </div>
             <div>
               <h3 className="text-lg font-bold text-white">
-                Our Privacy Promise: Zero Ads, No Logins, Complete Data Integrity
+                Our Privacy Promise: No Logins, On-Device Protection, Transparent Ad Support
               </h3>
               <p className="mt-2 text-sm text-white-80 leading-relaxed">
-                Focusli is designed to protect your focus, not harvest your data. We operate an <strong>authentication-free, hardware-backed identity model</strong> — no email or password is required to use the app. All app blocking, screen time analytics, and Strict Mode protections run directly on your phone's hardware. <strong>We do not sell, rent, monetize, or profile your private browsing activity or app usage.</strong>
+                Focusli is designed to protect your focus, not harvest your data. We operate an <strong>authentication-free, hardware-backed identity model</strong> — no email or password is required to use the app. All app blocking, screen time analytics, and Strict Mode protections run directly on your phone's hardware. <strong>We never sell your private browsing activity or app usage, and Accessibility or UsageStats data is never used for advertising.</strong> To keep Focusli free for students, we display limited banner advertisements via Google AdMob (with regional consent controls) and use Firebase Analytics for app stability diagnostics.
               </p>
             </div>
           </div>
@@ -91,11 +91,12 @@ export default function PrivacyPolicy({ setActivePage }) {
             <li><a href="#section-4" className="hover-underline">4. Accessibility Service Policy Declaration</a></li>
             <li><a href="#section-5" className="hover-underline">5. Strict Mode</a></li>
             <li><a href="#section-6" className="hover-underline">6. Cloud Synchronization &amp; Focus Squads</a></li>
-            <li><a href="#section-7" className="hover-underline">7. Data Storage, Security &amp; Encryption</a></li>
-            <li><a href="#section-8" className="hover-underline">8. Data Retention &amp; User Deletion Rights</a></li>
-            <li><a href="#section-9" className="hover-underline">9. Children &amp; Student Privacy</a></li>
-            <li><a href="#section-10" className="hover-underline">10. Global Rights (GDPR, CCPA &amp; DPDP)</a></li>
-            <li><a href="#section-11" className="hover-underline">11. Contact &amp; Data Protection Officer</a></li>
+            <li><a href="#section-7" className="hover-underline">7. Advertising &amp; Analytics (AdMob &amp; Firebase)</a></li>
+            <li><a href="#section-8" className="hover-underline">8. Data Storage, Security &amp; Encryption</a></li>
+            <li><a href="#section-9" className="hover-underline">9. Data Retention &amp; User Deletion Rights</a></li>
+            <li><a href="#section-10" className="hover-underline">10. Children &amp; Student Privacy</a></li>
+            <li><a href="#section-11" className="hover-underline">11. Global Rights (GDPR, CCPA &amp; DPDP)</a></li>
+            <li><a href="#section-12" className="hover-underline">12. Contact &amp; Data Protection Officer</a></li>
           </ol>
         </div>
 
@@ -160,6 +161,19 @@ export default function PrivacyPolicy({ setActivePage }) {
                   <li><strong>Daily Streaks &amp; Milestones:</strong> Total completed focus hours and consecutive daily streak counts.</li>
                   <li><strong>Focus Squads (Community):</strong> Your chosen display nickname (e.g., "Arjun K."), squad membership, and cheer emoji reactions sent to teammates.</li>
                   <li><strong>Custom Scheduled Routines:</strong> Day-of-week and time intervals for automated focus alarms.</li>
+                </ul>
+              </div>
+
+              {/* Advertising & Analytics SDK Data */}
+              <div className="p-4 rounded-xl bg-white-5 border border-white-10">
+                <h4 className="text-white font-semibold text-sm mb-1 flex items-center gap-2">
+                  <FileCheck className="w-4 h-4 text-brand" />
+                  C. Third-Party Advertising &amp; Diagnostics (Google AdMob &amp; Firebase)
+                </h4>
+                <ul className="list-disc pl-5 space-y-1 text-sm text-white-70 mt-2">
+                  <li><strong>Advertising Identifiers &amp; Signals:</strong> Google AdMob may process your Google Advertising ID (AAID), IP-derived approximate location, ad interaction events, and device diagnostics to serve and measure banner ads (see Section 7).</li>
+                  <li><strong>App Stability &amp; Diagnostics:</strong> Firebase Analytics processes aggregated app launch, performance, and stability events to help diagnose bugs and crashes.</li>
+                  <li><strong>Strict Isolation:</strong> Neither AdMob nor Firebase Analytics ever receives your AccessibilityService events, UsageStats screen time data, or custom blocklists.</li>
                 </ul>
               </div>
             </div>
@@ -386,7 +400,72 @@ export default function PrivacyPolicy({ setActivePage }) {
           {/* SECTION 7 */}
           <section id="section-7" className="scroll-mt-36">
             <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">7.</span> Data Storage, Security &amp; Encryption
+              <span className="text-brand">7.</span> Advertising &amp; Analytics (Google AdMob &amp; Firebase)
+            </h2>
+            <p className="mb-4">
+              To offer Focusli's core focus timer and distraction blocker free of charge, Focusli displays non-intrusive banner advertisements powered by <strong>Google AdMob</strong> and collects aggregated diagnostic metrics via <strong>Google Firebase Analytics</strong>:
+            </p>
+            <div className="space-y-4">
+              <div className="p-4 rounded-xl bg-card border border-white-10 space-y-2">
+                <h4 className="text-white font-semibold text-sm flex items-center gap-2">
+                  <FileCheck className="w-4 h-4 text-brand" />
+                  <span>Google AdMob &amp; Advertising ID</span>
+                </h4>
+                <p className="text-sm text-white-70">
+                  The Google Mobile Ads SDK may automatically collect and share device identifiers (such as the Google Advertising ID / AAID), approximate location inferred from IP address, app interactions (ad views and taps), and diagnostic crash/performance information to deliver, cap, and measure advertisements.
+                </p>
+                <p className="text-sm text-white-70">
+                  Banner ads are configured with a maximum content rating of <strong>PG</strong> and are never shown while an active Strict Mode timer is running.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-card border border-white-10 space-y-2">
+                <h4 className="text-white font-semibold text-sm flex items-center gap-2">
+                  <UserCheck className="w-4 h-4 text-brand" />
+                  <span>Consent Controls &amp; Ad Personalization Opt-Out</span>
+                </h4>
+                <p className="text-sm text-white-70">
+                  Where required by regional privacy laws (including the EEA, UK, and applicable US states), Focusli presents Google's User Messaging Platform (UMP) consent prompt on startup so you can manage or withdraw consent for personalized ads. You can also opt out of personalized advertising or reset your Advertising ID anytime in Android under <code>Settings &gt; Google &gt; Ads</code> (or <code>Privacy &gt; Ads</code>).
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-card border border-white-10 space-y-2">
+                <h4 className="text-white font-semibold text-sm flex items-center gap-2">
+                  <EyeOff className="w-4 h-4 text-brand" />
+                  <span>Zero Cross-Use With Accessibility or Usage Data</span>
+                </h4>
+                <p className="text-sm text-white-70">
+                  In strict compliance with Google Play's Accessibility and User Data policies, data observed by <code>BlockerAccessibilityService</code> or <code>UsageStatsManager</code> is processed strictly on-device in real time and is <strong>never</strong> shared with Google AdMob, Firebase Analytics, or any third-party advertising network.
+                </p>
+              </div>
+
+              <p className="text-xs text-white-70">
+                Learn more about how Google handles data in partner apps at{' '}
+                <a
+                  href="https://policies.google.com/technologies/partner-sites"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brand hover-underline"
+                >
+                  policies.google.com/technologies/partner-sites
+                </a>{' '}
+                and{' '}
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brand hover-underline"
+                >
+                  policies.google.com/privacy
+                </a>.
+              </p>
+            </div>
+          </section>
+
+          {/* SECTION 8 */}
+          <section id="section-8" className="scroll-mt-36">
+            <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
+              <span className="text-brand">8.</span> Data Storage, Security &amp; Encryption
             </h2>
             <p className="mb-4">
               We employ strict industry-standard measures to safeguard your information:
@@ -414,10 +493,10 @@ export default function PrivacyPolicy({ setActivePage }) {
             </div>
           </section>
 
-          {/* SECTION 8 */}
-          <section id="section-8" className="scroll-mt-36">
+          {/* SECTION 9 */}
+          <section id="section-9" className="scroll-mt-36">
             <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">8.</span> Data Retention &amp; User Deletion Rights
+              <span className="text-brand">9.</span> Data Retention &amp; User Deletion Rights
             </h2>
             <p className="mb-4">
               You maintain total autonomy over your data:
@@ -435,20 +514,20 @@ export default function PrivacyPolicy({ setActivePage }) {
             </ul>
           </section>
 
-          {/* SECTION 9 */}
-          <section id="section-9" className="scroll-mt-36">
-            <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">9.</span> Children &amp; Student Privacy
-            </h2>
-            <p>
-              Focusli is specifically tailored to assist high school, college, and competitive exam students (such as JEE, NEET, UPSC, CA, and Board exams). We do not knowingly collect personal identifiable information from children under 13 without verified parental consent. If a parent or guardian becomes aware that their child has provided unauthorized data, please contact us immediately at <code>dev.focusli@gmail.com</code> for expedited removal.
-            </p>
-          </section>
-
           {/* SECTION 10 */}
           <section id="section-10" className="scroll-mt-36">
             <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">10.</span> Global Rights (GDPR, CCPA &amp; Indian DPDP Act)
+              <span className="text-brand">10.</span> Children &amp; Student Privacy
+            </h2>
+            <p>
+              Focusli is specifically tailored to assist high school, college, and competitive exam students (such as JEE, NEET, UPSC, CA, and Board exams). We do not knowingly collect personal identifiable information from children under 13 without verified parental consent, and ad requests are configured as non-child-directed with content capped at PG. If a parent or guardian becomes aware that their child has provided unauthorized data, please contact us immediately at <code>dev.focusli@gmail.com</code> for expedited removal.
+            </p>
+          </section>
+
+          {/* SECTION 11 */}
+          <section id="section-11" className="scroll-mt-36">
+            <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
+              <span className="text-brand">11.</span> Global Rights (GDPR, CCPA &amp; Indian DPDP Act)
             </h2>
             <p className="mb-3">
               Depending on your location, you enjoy comprehensive statutory privacy rights under the European Union GDPR, California Consumer Privacy Act (CCPA), and the Indian Digital Personal Data Protection (DPDP) Act 2023:
@@ -461,10 +540,10 @@ export default function PrivacyPolicy({ setActivePage }) {
             </ul>
           </section>
 
-          {/* SECTION 11 */}
-          <section id="section-11" className="scroll-mt-36 pt-6 border-t border-white-10">
+          {/* SECTION 12 */}
+          <section id="section-12" className="scroll-mt-36 pt-6 border-t border-white-10">
             <h2 className="text-xl sm-text-2xl font-bold text-white mb-4 flex items-center gap-2">
-              <span className="text-brand">11.</span> Contact &amp; Data Protection Officer
+              <span className="text-brand">12.</span> Contact &amp; Data Protection Officer
             </h2>
             <p className="mb-4">
               If you have any questions, compliance requests, or concerns regarding this Privacy Policy or our Android accessibility service implementation, please contact our Data Protection Team:
